@@ -1,0 +1,18 @@
+This entry includes a WebAssembly build derived from:
+
+  FastNonogramSolver (nonosolve)
+  https://github.com/hyouv/FastNonogramSolver
+  MIT License
+  Copyright (c) 2024 hyouv
+
+and the Kissat SAT solver:
+
+  Kissat 4.0.4
+  https://github.com/arminbiere/kissat
+  MIT License
+  Copyright (c) 2020-2024 Armin Biere
+
+Both are distributed under the MIT License. The full MIT text is reproduced in
+LICENSE, and the wasm binary is shipped unmodified from the build used for this
+entry.
+
